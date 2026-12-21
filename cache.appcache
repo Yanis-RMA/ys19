@@ -1,6 +1,5 @@
 CACHE MANIFEST
 
-CACHE:
 index.html
 jb.html
 launch.js
@@ -23,8 +22,8 @@ out/1352.bin
 out/1400.bin
 out/1402.bin
 Logo01.png
+NETWORK;
 FALLBACK:
 / jb.html
-
-NETWORK:
+index.html
 *

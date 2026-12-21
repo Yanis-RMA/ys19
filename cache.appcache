@@ -1,4 +1,7 @@
 CACHE MANIFEST
+#ys19
+
+CACHE:
 
 index.html
 jb.html
@@ -21,9 +24,9 @@ out/1350.bin
 out/1352.bin
 out/1400.bin
 out/1402.bin
-Logo01.png
-NETWORK;
+
 FALLBACK:
 / jb.html
-index.html
+
+NETWORK:
 *

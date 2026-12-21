@@ -1,6 +1,4 @@
 CACHE MANIFEST
-# mansoor0x Afterglow GoldHEN offline cache
-# build: mansoor0x-1402-final-1
 
 CACHE:
 index.html
@@ -24,7 +22,7 @@ out/1350.bin
 out/1352.bin
 out/1400.bin
 out/1402.bin
-
+logo01.png
 FALLBACK:
 / jb.html
 

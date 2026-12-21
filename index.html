@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" manifest="cache.appcache">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GSM PRO OUADHIA</title>
+</head>
+<style>
+  html, body { margin:0; padding:0; background:rgb(169, 120, 182); color:palegreen; text-align:justify;
+               font:15px/1.45 "Segoe Script", system-ui, sans-serif; }
+  .logo{
+        text-align: center;
+        padding: 8px 10px;
+        background: #a67dff;
+        border-bottom: 1px solid #1e2732;
+      }
+  img {
+        width: 30px;
+        height: 30px;
+        margin-right: 8px;
+        border-radius: 20%;
+        vertical-align: middle;
+      }
+      .mon-num {text-align: right; color: palegreen; font-size: 26px; position: relative ;}
+  .footer {font-size:30px; font-weight:900; color:goldenrod;text-align:right}
+  .name {font-size:60px; font-weight:300;color:palegreen;font:"segeo script";}
+  #wrap { padding:16px 18px; }
+  #state { font-size:35px; font-weight:700; margin:0 0 6px;color:#ad6ec2; }
+  #det { font-size:22px; color:#232868; margin:0 0 4px; }
+  #det b { color:#2863c4; font-weight:600; }
+  #cache { font-size:12px; color:red; margin:0 0 10px; min-height:14px; }
+  #cache.cacheok { color:#7fd0a0; }
+  .ok { color:green; } .bad { color:red; } .warn { color:#d8c07f; }
+  #brand { text-align:center; padding:8px 10px; background:#0e1116;
+           border-bottom:1px solid #1e2732; }
+  #brand img { width:28px; height:28px; margin-right:8px; border-radius:50%;
+               vertical-align:middle; }
+  #brand b { font-size:15px; font-weight:700; letter-spacing:.14em;
+             color:#e6ebf2; vertical-align:middle; }
+</style>
+<body>
+  <header><h1>YANIS RMA</h1><p>PS4 HEN</p></header>
+  <main>
+    <div class="logo"><img src="logo01.png" alt="" width="8" height="8"><b>YANIS RMA</b></div>
+    <p>Starting GoldHEN automatically…</p>
+    <p id="count" aria-live="polite">Preparing…</p>
+    <p id="cache" aria-live="polite"></p>
+    <form id="pick" hidden>
+      <input type="radio" name="payload" value="goldhen" checked>
+      <input type="checkbox" id="auto" checked>
+    </form>
+  </main>
+ <footer class="footer"><h2>Republier par Yanis Lalmas</h2>
+<H2>0555 32 71 98</H2></footer>
+  <script src="launch.js"></script>
+</body>
+</html>

@@ -25,6 +25,7 @@ out/1400.bin
 out/1402.bin
 logo01.jpg
 FALLBACK:
+index.html
 exploit.html
 
 NETWORK:
